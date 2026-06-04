@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">🎓</div>
+
+    <h1>Data Mahasiswa</h1>
+
+    <p class="subtitle">
+        Form Input Mahasiswa
+    </p>
+
+    <form id="formMahasiswa">
+
+        <label>Nama Mahasiswa</label>
+        <input type="text" id="nama" placeholder="Masukkan nama">
+
+        <label>NIM</label>
+        <input type="text" id="nim" placeholder="Masukkan NIM">
+
+        <label>Jurusan</label>
+        <input type="text" id="jurusan" placeholder="Masukkan jurusan">
+
+        <button type="submit">
+            Simpan Data
+        </button>
+
+    </form>
+
+    <div id="hasil"></div>
+
+    <div class="footer">
+        REST API FastAPI + Supabase
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
